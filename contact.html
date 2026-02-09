@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ติดต่อเรา - ท่องเที่ยวลำปาง</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>🐘 ลำปาง เมืองรถม้า</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">หน้าแรก</a></li>
+                    <li><a href="wat-phra-that.html">วัดพระธาตุฯ</a></li>
+                    <li><a href="kad-kong-ta.html">ตลาดกาดกองต้า</a></li>
+                    <li><a href="elephant-center.html">ศูนย์อนุรักษ์ช้าง</a></li>
+                    <li><a href="contact.html" class="active">ติดต่อเรา</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="height: 300px; background-image: linear-gradient(rgba(244, 164, 96, 0.8), rgba(210, 105, 30, 0.8)), url('https://images.unsplash.com/photo-1423666639041-f56000c27a9a?w=1600&h=400&fit=crop'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; text-align: center; color: white;">
+        <div class="hero-content">
+            <h2 style="font-size: 3rem; margin-bottom: 10px;">ติดต่อเรา</h2>
+            <p style="font-size: 1.2rem;">มีคำถามหรือต้องการข้อมูลเพิ่มเติม? ติดต่อเราได้เลย!</p>
+        </div>
+    </section>
+
+    <section class="contact-section" style="padding: 60px 0;">
+        <div class="container">
+            <div class="contact-container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px;">
+                <div class="contact-info">
+                    <h2 style="color: #8B4513; margin-bottom: 30px;">ข้อมูลติดต่อ</h2>
+                    
+                    <div style="margin-bottom: 30px;">
+                        <h3 style="color: #F4A460; margin-bottom: 15px;">📍 ที่อยู่</h3>
+                        <p>เว็บไซต์ท่องเที่ยวลำปาง<br>
+                        จังหวัดลำปาง ภาคเหนือ ประเทศไทย 52000</p>
+                    </div>
+
+                    <div style="margin-bottom: 30px;">
+                        <h3 style="color: #F4A460; margin-bottom: 15px;">📞 เบอร์โทรศัพท์</h3>
+                        <p>โทร: 054-XXX-XXXX<br>
+                        มือถือ: 08X-XXX-XXXX</p>
+                    </div>
+
+                    <div style="margin-bottom: 30px;">
+                        <h3 style="color: #F4A460; margin-bottom: 15px;">📧 อีเมล</h3>
+                        <p>info@lampang-tourism.com<br>
+                        contact@lampang-tourism.com</p>
+                    </div>
+
+                    <div style="margin-bottom: 30px;">
+                        <h3 style="color: #F4A460; margin-bottom: 15px;">⏰ เวลาทำการ</h3>
+                        <p>จันทร์ - ศุกร์: 08:00 - 17:00 น.<br>
+                        เสาร์ - อาทิตย์: 09:00 - 16:00 น.</p>
+                    </div>
+
+                    <div>
+                        <h3 style="color: #F4A460; margin-bottom: 15px;">🌐 โซเชียลมีเดีย</h3>
+                        <p>Facebook: LampangTourism<br>
+                        Instagram: @lampang_travel<br>
+                        Twitter: @LampangTravel<br>
+                        LINE: @lampangtour</p>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h2 style="color: #8B4513; margin-bottom: 30px;">ส่งข้อความถึงเรา</h2>
+                    <form>
+                        <div class="form-group" style="margin-bottom: 15px;">
+                            <label for="name" style="display: block; margin-bottom: 5px;">ชื่อ-นามสกุล *</label>
+                            <input type="text" id="name" name="name" required placeholder="กรุณากรอกชื่อ-นามสกุล" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;">
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: 15px;">
+                            <label for="email" style="display: block; margin-bottom: 5px;">อีเมล *</label>
+                            <input type="email" id="email" name="email" required placeholder="example@email.com" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;">
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: 15px;">
+                            <label for="phone" style="display: block; margin-bottom: 5px;">เบอร์โทรศัพท์</label>
+                            <input type="tel" id="phone" name="phone" placeholder="08X-XXX-XXXX" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;">
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: 15px;">
+                            <label for="subject" style="display: block; margin-bottom: 5px;">หัวข้อ *</label>
+                            <input type="text" id="subject" name="subject" required placeholder="หัวข้อที่ต้องการติดต่อ" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;">
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: 15px;">
+                            <label for="message" style="display: block; margin-bottom: 5px;">ข้อความ *</label>
+                            <textarea id="message" name="message" required placeholder="พิมพ์ข้อความของคุณที่นี่..." style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; height: 100px;"></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn" style="background-color: #8B4513; color: white; padding: 12px 25px; border: none; border-radius: 5px; cursor: pointer; font-size: 16px;">ส่งข้อความ</button>
+                    </form>
+
+                    <div style="margin-top: 20px; padding: 15px; background-color: #FFF8DC; border-radius: 5px;">
+                        <p style="font-size: 14px; color: #666; margin: 0;">
+                            <strong>หมายเหตุ:</strong> ฟิลด์ที่มีเครื่องหมาย * จำเป็นต้องกรอก เราจะตอบกลับภายใน 24 ชั่วโมง
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 80px;">
+                <h2 style="text-align: center; color: #8B4513; margin-bottom: 40px;">คำถามที่พบบ่อย (FAQ)</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                    <div style="background-color: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                        <h3 style="color: #8B4513; margin-bottom: 15px;">🚗 การเดินทางไปลำปาง</h3>
+                        <p>จากกรุงเทพฯ สามารถเดินทางโดยรถยนต์ รถไฟ หรือเครื่องบิน ระยะทางประมาณ 600 กิโลเมตร ใช้เวลาเดินทางโดยรถยนต์ประมาณ 8-9 ชั่วโมง</p>
+                    </div>
+                    <div style="background-color: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                        <h3 style="color: #8B4513; margin-bottom: 15px;">☀️ ช่วงเวลาที่เหมาะในการท่องเที่ยว</h3>
+                        <p>ช่วงเดือนพฤศจิกายน - กุมภาพันธ์ เป็นช่วงที่อากาศเย็นสบาย เหมาะสำหรับการท่องเที่ยวและถ่ายภาพ</p>
+                    </div>
+                    <div style="background-color: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                        <h3 style="color: #8B4513; margin-bottom: 15px;">🏨 ที่พัก</h3>
+                        <p>ลำปางมีที่พักหลากหลายระดับ ตั้งแต่โฮมสเตย์ รีสอร์ท จนถึงโรงแรมระดับ 4-5 ดาว ราคาเริ่มต้นประมาณ 500 บาทต่อคืน</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 80px; background-color: white; padding: 50px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+                <h2 style="text-align: center; color: #8B4513; margin-bottom: 40px;">เส้นทางท่องเที่ยว 2 วัน 1 คืน</h2>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px;">
+                    <div>
+                        <h3 style="color: #F4A460; margin-bottom: 20px; font-size: 24px;">📅 วันที่ 1</h3>
+                        <ul style="list-style: none; padding-left: 0;">
+                            <li style="padding: 15px; border-left: 4px solid #F4A460; margin-bottom: 15px; background-color: #FFF8DC;"><strong>08:00</strong> - เช็คอินที่ที่พัก พักผ่อน</li>
+                            <li style="padding: 15px; border-left: 4px solid #F4A460; margin-bottom: 15px; background-color: #FFF8DC;"><strong>10:00</strong> - ชมวัดพระธาตุลำปางหลวง</li>
+                            <li style="padding: 15px; border-left: 4px solid #F4A460; margin-bottom: 15px; background-color: #FFF8DC;"><strong>12:00</strong> - รับประทานอาหารกลางวัน</li>
+                            <li style="padding: 15px; border-left: 4px solid #F4A460; margin-bottom: 15px; background-color: #FFF8DC;"><strong>14:00</strong> - เดินเล่นกาดกองต้าและซื้อของฝาก</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 style="color: #F4A460; margin-bottom: 20px; font-size: 24px;">📅 วันที่ 2</h3>
+                        <ul style="list-style: none; padding-left: 0;">
+                            <li style="padding: 15px; border-left: 4px solid #F4A460; margin-bottom: 15px; background-color: #FFF8DC;"><strong>08:30</strong> - เดินทางไปศูนย์อนุรักษ์ช้างไทย</li>
+                            <li style="padding: 15px; border-left: 4px solid #F4A460; margin-bottom: 15px; background-color: #FFF8DC;"><strong>10:00</strong> - ชมการแสดงและอาบน้ำช้าง</li>
+                            <li style="padding: 15px; border-left: 4px solid #F4A460; margin-bottom: 15px; background-color: #FFF8DC;"><strong>12:00</strong> - รับประทานอาหารกลางวัน</li>
+                            <li style="padding: 15px; border-left: 4px solid #F4A460; margin-bottom: 15px; background-color: #FFF8DC;"><strong>14:00</strong> - เดินทางกลับโดยสวัสดิภาพ</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 60px; text-align: center;">
+                <a href="index.html" style="text-decoration: none; background-color: #F4A460; color: white; padding: 15px 30px; border-radius: 30px; font-weight: bold;">กลับสู่หน้าแรก</a>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background-color: #333; color: white; padding: 40px 0; margin-top: 60px;">
+        <div class="container" style="display: flex; justify-content: space-around; flex-wrap: wrap; text-align: center;">
+            <div class="footer-section">
+                <h3>เกี่ยวกับเรา</h3>
+                <p>เว็บไซต์ท่องเที่ยวลำปาง ให้ข้อมูลแหล่งท่องเที่ยวและวัฒนธรรม</p>
+            </div>
+            <div class="footer-section">
+                <h3>เมนูหลัก</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li><a href="index.html" style="color: white; text-decoration: none;">หน้าแรก</a></li>
+                    <li><a href="contact.html" style="color: white; text-decoration: none;">ติดต่อเรา</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom" style="text-align: center; margin-top: 20px; border-top: 1px solid #555; padding-top: 20px;">
+            <p>&copy; 2026 ท่องเที่ยวลำปาง. สร้างด้วย ❤️ โดยนักเรียน ป.6</p>
+        </div>
+    </footer>
+</body>
+</html>
